@@ -37,6 +37,9 @@ One of the validations for the we get in the registration is when we click on cr
 The second validation is that when the password and confirm password is empty!!! When we click on create account without giving the password fields, it gives an alert "Password should be atleast 4-6 characters and alphanumeric".
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/registervalidation2.PNG">
 
+7. Successful Registration Page
+Once we give the correct details and create account. The account will be created. In the below screen shot, I have used abc@gmail.com as the Email or UserName and some Password. Then I clicked on Create Account, then the account got created. If we can see the screen shots for login page with details, these are the same details which I have logged in.
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/CreateAccount.PNG">
 7. Main Page
 This is the heart of the API. Once we login to the application, we get a search box asking for some text. Once we enter text and click on Convert, it will give the percentage of the field, the search parameter belongs to. 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/MainPage.PNG">
