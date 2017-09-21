@@ -27,7 +27,7 @@ When we enter the wrong details, it prompts an error saying "please enter correc
 
 4. Register Page
 The register page asks for three fields. Email, Password and Confirm Password.
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/RegisterPage.PNG">
 
 5.Registration Page Validation1
 One of the validations for the we get in the registration is when we click on create account without entering any details. It asks for "Enter valid email address".
