@@ -1,1 +1,11 @@
-Welcome to the CS5551_PranoopMutha_LabAssignment4 wiki!
+###Android Studio OAuth API Integrator
+**WireFrames**
+
+1. Login Page Wire Frame
+This is the wire frame for the login page. It gives an overview of the original login page of the application.
+
+2. Register Page Wire Frame
+This is the wire frame of the register or sign up page. It gives an outline of the original register page of the application.
+
+3. Main Page or Home Page
+This is the wire frame for the home page of the application. It gives an virtual image of the original home page of the application.
