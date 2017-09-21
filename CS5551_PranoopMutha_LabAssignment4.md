@@ -31,11 +31,11 @@ The register page asks for three fields. Email, Password and Confirm Password.
 
 5.Registration Page Validation1
 One of the validations for the we get in the registration is when we click on create account without entering any details. It asks for "Enter valid email address".
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/registervalidation1.PNG">
 
 6. Registration Page Validation2
 The second validation is that when the password and confirm password is empty!!! When we click on create account without giving the password fields, it gives an alert "Password should be atleast 4-6 characters and alphanumeric".
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/registervalidation2.PNG">
 
 7. Main Page
 This is the heart of the API. Once we login to the application, we get a search box asking for some text. Once we enter text and click on Convert, it will give the percentage of the field, the search parameter belongs to. 
