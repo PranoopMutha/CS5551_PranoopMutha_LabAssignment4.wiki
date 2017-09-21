@@ -43,4 +43,4 @@ This is the heart of the API. Once we login to the application, we get a search 
 
 8. LogOut Feature
 We also have the logout feature. We click on logout. It redirects us to the login page.
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/logout.PNG">
