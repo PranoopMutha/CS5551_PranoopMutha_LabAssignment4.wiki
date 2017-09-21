@@ -39,7 +39,7 @@ The second validation is that when the password and confirm password is empty!!!
 
 7. Main Page
 This is the heart of the API. Once we login to the application, we get a search box asking for some text. Once we enter text and click on Convert, it will give the percentage of the field, the search parameter belongs to. 
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/MainPage.PNG">
 
 8. LogOut Feature
 We also have the logout feature. We click on logout. It redirects us to the login page.
