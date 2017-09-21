@@ -19,4 +19,6 @@ Once we run the java file and select the respective emulator, we get the phone. 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/loginpage.PNG">
 
 2. Login Page with Values
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment4/blob/master/documentation/login2.PNG">
+
 
